@@ -21,6 +21,7 @@
 
 .contact {
   font-style: normal;
+  letter-spacing: inherit;
 }
 .link:hover {
   color: #404bbf;
